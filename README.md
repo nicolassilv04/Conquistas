@@ -1,2 +1,2 @@
 # Conquistas
-Ganhar conquistas!!!
+Ganhar conquistas
